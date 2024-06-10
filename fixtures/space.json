@@ -1,0 +1,595 @@
+{
+  "published": [
+    {
+      "metadata": {
+        "tags": []
+      },
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "fixtures"
+          }
+        },
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "id": "author-renzo",
+        "type": "Entry",
+        "createdAt": "2024-05-20T10:00:00.000Z",
+        "updatedAt": "2024-05-20T10:00:00.000Z",
+        "revision": 1,
+        "locale": "en-US",
+        "contentType": {
+          "sys": {
+            "type": "Link",
+            "linkType": "ContentType",
+            "id": "author"
+          }
+        }
+      },
+      "fields": {
+        "name": "Renzo Barcos"
+      }
+    },
+    {
+      "metadata": {
+        "tags": []
+      },
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "fixtures"
+          }
+        },
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "id": "code-fetch",
+        "type": "Entry",
+        "createdAt": "2024-05-20T10:00:00.000Z",
+        "updatedAt": "2024-05-20T10:00:00.000Z",
+        "revision": 1,
+        "locale": "en-US",
+        "contentType": {
+          "sys": {
+            "type": "Link",
+            "linkType": "ContentType",
+            "id": "codeBlock"
+          }
+        }
+      },
+      "fields": {
+        "language": "ts",
+        "code": "const posts = await client.getEntries({ content_type: 'blogPost' })\nconsole.log(posts.items.length < 10 && 'few posts')"
+      }
+    },
+    {
+      "metadata": {
+        "tags": []
+      },
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "fixtures"
+          }
+        },
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "id": "post-rich-text",
+        "type": "Entry",
+        "createdAt": "2024-05-28T09:00:00.000Z",
+        "updatedAt": "2024-05-28T09:00:00.000Z",
+        "revision": 1,
+        "locale": "en-US",
+        "contentType": {
+          "sys": {
+            "type": "Link",
+            "linkType": "ContentType",
+            "id": "blogPost"
+          }
+        }
+      },
+      "fields": {
+        "title": "Rendering rich text on the server",
+        "slug": "rendering-rich-text",
+        "excerpt": "Turning a Contentful rich text document into HTML before it reaches the browser.",
+        "publishDate": "2024-05-28",
+        "tags": [
+          "nuxt",
+          "contentful"
+        ],
+        "body": {
+          "nodeType": "document",
+          "data": {},
+          "content": [
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "The body field is a JSON document, not HTML. ",
+                  "marks": [],
+                  "data": {}
+                },
+                {
+                  "nodeType": "text",
+                  "value": "We render it on the server",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "data": {}
+                },
+                {
+                  "nodeType": "text",
+                  "value": ".",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "heading-2",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Links",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "External links like the ",
+                  "marks": [],
+                  "data": {}
+                },
+                {
+                  "nodeType": "hyperlink",
+                  "data": {
+                    "uri": "https://www.contentful.com/developers/docs/concepts/rich-text/"
+                  },
+                  "content": [
+                    {
+                      "nodeType": "text",
+                      "value": "rich text docs",
+                      "marks": [],
+                      "data": {}
+                    }
+                  ]
+                },
+                {
+                  "nodeType": "text",
+                  "value": " open in a new tab, and links to other posts like ",
+                  "marks": [],
+                  "data": {}
+                },
+                {
+                  "nodeType": "entry-hyperlink",
+                  "data": {
+                    "target": {
+                      "sys": {
+                        "type": "Link",
+                        "linkType": "Entry",
+                        "id": "post-caching"
+                      }
+                    }
+                  },
+                  "content": [
+                    {
+                      "nodeType": "text",
+                      "value": "the caching one",
+                      "marks": [],
+                      "data": {}
+                    }
+                  ]
+                },
+                {
+                  "nodeType": "text",
+                  "value": " become internal routes.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "embedded-asset-block",
+              "data": {
+                "target": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Asset",
+                    "id": "asset-cover-2"
+                  }
+                }
+              },
+              "content": []
+            },
+            {
+              "nodeType": "embedded-entry-block",
+              "data": {
+                "target": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Entry",
+                    "id": "code-fetch"
+                  }
+                }
+              },
+              "content": []
+            },
+            {
+              "nodeType": "embedded-entry-block",
+              "data": {
+                "target": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Entry",
+                    "id": "post-deleted"
+                  }
+                }
+              },
+              "content": []
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "The block above points to an entry that no longer exists and is skipped.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            }
+          ]
+        },
+        "cover": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Asset",
+            "id": "asset-cover-1"
+          }
+        },
+        "author": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Entry",
+            "id": "author-renzo"
+          }
+        }
+      }
+    },
+    {
+      "metadata": {
+        "tags": []
+      },
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "fixtures"
+          }
+        },
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "id": "post-caching",
+        "type": "Entry",
+        "createdAt": "2024-05-14T09:00:00.000Z",
+        "updatedAt": "2024-05-14T09:00:00.000Z",
+        "revision": 1,
+        "locale": "en-US",
+        "contentType": {
+          "sys": {
+            "type": "Link",
+            "linkType": "ContentType",
+            "id": "blogPost"
+          }
+        }
+      },
+      "fields": {
+        "title": "Caching Contentful responses",
+        "slug": "caching-contentful-responses",
+        "excerpt": "Short shared cache for published content, no cache at all for previews.",
+        "publishDate": "2024-05-14",
+        "tags": [
+          "contentful",
+          "caching"
+        ],
+        "body": {
+          "nodeType": "document",
+          "data": {},
+          "content": [
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Published pages send s-maxage=60 with stale-while-revalidate. Preview responses are never cached.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            }
+          ]
+        },
+        "author": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Entry",
+            "id": "author-renzo"
+          }
+        }
+      }
+    },
+    {
+      "metadata": {
+        "tags": []
+      },
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "fixtures"
+          }
+        },
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "id": "post-images",
+        "type": "Entry",
+        "createdAt": "2024-04-30T09:00:00.000Z",
+        "updatedAt": "2024-04-30T09:00:00.000Z",
+        "revision": 1,
+        "locale": "en-US",
+        "contentType": {
+          "sys": {
+            "type": "Link",
+            "linkType": "ContentType",
+            "id": "blogPost"
+          }
+        }
+      },
+      "fields": {
+        "title": "Images from the Contentful CDN",
+        "slug": "images-from-the-cdn",
+        "excerpt": "Letting the Images API resize covers instead of shipping the original file.",
+        "publishDate": "2024-04-30",
+        "tags": [
+          "nuxt",
+          "images"
+        ],
+        "body": {
+          "nodeType": "document",
+          "data": {},
+          "content": [
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Covers go through the contentful provider of Nuxt Image.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            }
+          ]
+        },
+        "cover": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Asset",
+            "id": "asset-cover-2"
+          }
+        },
+        "author": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Entry",
+            "id": "author-gone"
+          }
+        }
+      }
+    }
+  ],
+  "drafts": [
+    {
+      "metadata": {
+        "tags": []
+      },
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "fixtures"
+          }
+        },
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "id": "post-preview",
+        "type": "Entry",
+        "createdAt": "2024-06-02T09:00:00.000Z",
+        "updatedAt": "2024-06-02T09:00:00.000Z",
+        "revision": 1,
+        "locale": "en-US",
+        "contentType": {
+          "sys": {
+            "type": "Link",
+            "linkType": "ContentType",
+            "id": "blogPost"
+          }
+        }
+      },
+      "fields": {
+        "title": "Preview mode with draft entries",
+        "slug": "preview-mode",
+        "excerpt": "Draft entries only come back from the Preview API.",
+        "publishDate": "2024-06-02",
+        "tags": [
+          "contentful"
+        ],
+        "body": {
+          "nodeType": "document",
+          "data": {},
+          "content": [
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "This entry is a draft. You only see it with the preview secret.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            }
+          ]
+        },
+        "author": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Entry",
+            "id": "author-renzo"
+          }
+        }
+      }
+    }
+  ],
+  "assets": [
+    {
+      "metadata": {
+        "tags": []
+      },
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "fixtures"
+          }
+        },
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "id": "asset-cover-1",
+        "type": "Asset",
+        "createdAt": "2024-05-20T10:00:00.000Z",
+        "updatedAt": "2024-05-20T10:00:00.000Z",
+        "revision": 1,
+        "locale": "en-US"
+      },
+      "fields": {
+        "title": "Rich text cover",
+        "description": "Blocks of text on a grid",
+        "file": {
+          "url": "/fixtures/cover-1.svg",
+          "contentType": "image/svg+xml",
+          "fileName": "cover-1.svg",
+          "details": {
+            "size": 512,
+            "image": {
+              "width": 1200,
+              "height": 630
+            }
+          }
+        }
+      }
+    },
+    {
+      "metadata": {
+        "tags": []
+      },
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "fixtures"
+          }
+        },
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "id": "asset-cover-2",
+        "type": "Asset",
+        "createdAt": "2024-05-20T10:00:00.000Z",
+        "updatedAt": "2024-05-20T10:00:00.000Z",
+        "revision": 1,
+        "locale": "en-US"
+      },
+      "fields": {
+        "title": "Images cover",
+        "description": "",
+        "file": {
+          "url": "/fixtures/cover-2.svg",
+          "contentType": "image/svg+xml",
+          "fileName": "cover-2.svg",
+          "details": {
+            "size": 512,
+            "image": {
+              "width": 1200,
+              "height": 630
+            }
+          }
+        }
+      }
+    }
+  ]
+}
