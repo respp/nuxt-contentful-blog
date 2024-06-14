@@ -31,6 +31,15 @@ export const fixtureAdapter: Adapter = async (config) => {
   const limit = Number(params.limit ?? 100)
   items = items.slice(skip, skip + limit)
 
+  // The SDK sends select as "sys,fields.title,..."; keep only those fields.
+  if (typeof params.select === 'string') {
+    const keep = params.select.split(',').filter((f) => f.startsWith('fields.')).map((f) => f.slice(7))
+    items = items.map((e) => ({
+      ...e,
+      fields: Object.fromEntries(Object.entries(e.fields).filter(([k]) => keep.includes(k))),
+    })) as RawEntry[]
+  }
+
   return respond(config, 200, {
     sys: { type: 'Array' },
     total,
