@@ -1,6 +1,7 @@
 import type { Document } from '@contentful/rich-text-types'
 import type { EntryFieldTypes, EntrySkeletonType } from 'contentful'
 import type { BlogClient } from './client'
+import { renderRichText } from './richText'
 
 type AuthorSkeleton = EntrySkeletonType<{ name: EntryFieldTypes.Symbol }, 'author'>
 
@@ -38,7 +39,7 @@ export interface PostSummary {
 }
 
 export interface Post extends PostSummary {
-  body: Document
+  html: string
 }
 
 // Loose shapes: after withoutUnresolvableLinks a broken link is simply gone,
@@ -79,7 +80,7 @@ export async function getPost(client: BlogClient, slug: string): Promise<Post | 
   })
   const entry = res.items[0] as unknown as EntryLike | undefined
   if (!entry) return null
-  return { ...toSummary(entry), body: entry.fields.body as Document }
+  return { ...toSummary(entry), html: renderRichText(entry.fields.body as Document | undefined) }
 }
 
 export function toSummary(entry: EntryLike): PostSummary {
