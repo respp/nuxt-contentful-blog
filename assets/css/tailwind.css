@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .post-body > * + * {
+    @apply mt-4;
+  }
+  .post-body h2 {
+    @apply mt-8 text-2xl font-semibold;
+  }
+  .post-body a {
+    @apply underline underline-offset-2;
+  }
+  .post-body pre {
+    @apply overflow-x-auto rounded bg-stone-900 p-4 text-sm text-stone-100;
+  }
+  .post-body figure img {
+    @apply w-full rounded;
+  }
+}
