@@ -55,5 +55,15 @@ function date(e: RawEntry): string {
 }
 
 function respond(config: Parameters<Adapter>[0], status: number, data: unknown) {
-  return Promise.resolve({ data, status, statusText: String(status), headers: {}, config, request: {} })
+  // Fresh copy every time, like a real response off the wire. The SDK resolves
+  // links in place, and sharing the module-level fixtures between requests
+  // left later requests with half-resolved entries.
+  return Promise.resolve({
+    data: JSON.parse(JSON.stringify(data)),
+    status,
+    statusText: String(status),
+    headers: {},
+    config,
+    request: {},
+  })
 }
